@@ -1,4 +1,4 @@
-import '../../Estilos/Catalogo.css'
+import '../../estilos/Catalogo.css'
 import ItemsCantidad from '../../../ElementosCatalogoProductos.json'
 function BarraPosicion(){
     const cantidad = Object.keys(ItemsCantidad).length;
