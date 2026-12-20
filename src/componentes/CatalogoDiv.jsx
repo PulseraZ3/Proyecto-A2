@@ -1,4 +1,4 @@
-import '../Estilos/Catalogo.css';
+import '../estilos/Catalogo.css';
 
 import Barra from './subcomponents/BarraHistorial'; // terminada
 import Cards from './subcomponents/CardCategorias';
