@@ -5,8 +5,8 @@ function MainComercio(){
             <h1><span>Empresa Amarilla</span> | Precios</h1>
             <div className='comercioContendor'>
                 <div>
-                    <img src='../public/precios.jpeg'/>
-                    <img src='../public/finan.jpg'/>
+                    <img src='../precios.jpeg'/>
+                    <img src='../finan.jpg'/>
                 </div>
                 <div>
                     <h2>Precios</h2>

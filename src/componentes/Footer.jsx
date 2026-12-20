@@ -65,10 +65,10 @@ function Footer() {
                         Lorem ipsum dolor sit amet consectetur, adipisicing elit. Voluptas quidem dolores.
                     </p>
                     <div className='redes-sociales'>
-                        <a href="#"><img src="../../public/facebook.png" alt="" /></a>
-                        <a href="#"><img src="../../public/linkedin.png" alt="" /></a>
-                        <a href="#"><img src="../../public/logotipo-de-instagram.png" alt="" /></a>
-                        <a href="#"><img src="../../public/whatsapp.png" alt="" /></a>
+                        <a href="#"><img src="../../facebook.png" alt="" /></a>
+                        <a href="#"><img src="../../linkedin.png" alt="" /></a>
+                        <a href="#"><img src="../../logotipo-de-instagram.png" alt="" /></a>
+                        <a href="#"><img src="../../whatsapp.png" alt="" /></a>
                     </div>
                 </div>
                 <RenderContent claves={data.claves}/>

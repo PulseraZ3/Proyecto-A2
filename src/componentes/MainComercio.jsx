@@ -5,8 +5,8 @@ function MainComercio(){
             <h1><span>Empresa Amarilla</span> | Comercio/Historia</h1>
             <div className='comercioContendor'>
                 <div>
-                    <img src='../public/motosjpg.webp'/>
-                    <img src='../public/images.jpeg'/>
+                    <img src='../motosjpg.webp'/>
+                    <img src='../images.jpeg'/>
                 </div>
                 <div>
                     <h2>Comercio</h2>

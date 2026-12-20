@@ -66,7 +66,7 @@ function MainDocumentacion(){
                     </section>
                 </div>
                 <div>
-                    <img src='../public/comprar.jpg'/>
+                    <img src='../comprar.jpg'/>
                 </div>
             </div>
         </div>

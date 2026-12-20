@@ -8,7 +8,7 @@ function MainIndex(){
                 <div className='Cards-contend'>
                     <div>
                         <a href='#'>                       
-                            <img src="../public/deportivas.jpeg"/>
+                            <img src="../deportivas.jpeg"/>
                         </a>
                         <h2>Deportivas</h2>
                         <button className='comprarButton'>
@@ -17,7 +17,7 @@ function MainIndex(){
                     </div>
                     <div>
                         <a href='#'>
-                            <img src="../public/urbanas2.webp"/>
+                            <img src="../urbanas2.webp"/>
                         </a>
                         <h2>Urbano</h2>
                         <button className='comprarButton'>
@@ -26,7 +26,7 @@ function MainIndex(){
                     </div>                    
                     <div>
                         <a href='#'>
-                            <img src="../public/trabajo.webp"/>
+                            <img src="../trabajo.webp"/>
                         </a>
                         <h2>Trabajo</h2>
                         <button className='comprarButton'>
