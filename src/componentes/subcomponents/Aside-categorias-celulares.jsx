@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import '../../Estilos/Catalogo.css';
+import '../estilos/Catalogo.css';
 import Items from '../../items-categorias-aside-celulares.json';
 
 function Aside() {

@@ -1,4 +1,4 @@
-import '../../Estilos/Catalogo.css'
+import '../../estilos/Catalogo.css'
 import InfoCards from '../../../CardsItems.json'
 function CardCategorias() {
     return (

@@ -1,4 +1,4 @@
-import '../../Estilos/Catalogo.css'
+import '../estilos/Catalogo.css'
 import items from '../../ElementosCatalogoProductos-celulares.json'
 function ElementosCatalogo() {
     return (

@@ -1,4 +1,4 @@
-import '../../Estilos/Catalogo.css'
+import '../../estilos/Catalogo.css'
 import Items from '../../../Historial.json'
 //terminado
 function Historialbarra(){
