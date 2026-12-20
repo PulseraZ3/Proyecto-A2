@@ -17,7 +17,7 @@ function BarraPosicion(){
                 <a href="#">2</a>
                 <a href="#">3</a>
                 <a href="#">4</a>
-                <a href="#">></a>
+                <a href="#">&gt;</a>
             </div>
         </div>
     )
