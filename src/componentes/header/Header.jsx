@@ -1,4 +1,4 @@
-import '../../estilos/header.css'
+import '../../estilos/Header.css'
 import { useEffect, useState, useRef } from 'react';
 function Header() {
     const [modalVisible, setModalVisible] = useState(false);
