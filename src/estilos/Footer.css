@@ -1,0 +1,90 @@
+.footer-contenedor{
+    height: auto;
+    background-color: white;
+    font-family: 'Roboto';
+}
+.margin-footer{
+    padding: 20px 0px;
+    display: grid;
+    grid-template-columns:1fr 2fr;
+    margin: 0px 10%;
+}
+.footer-contenedor h2{
+    text-align: center;
+    width: auto;
+}
+.footer-contenedor p{
+    margin-left: 20px;
+    text-align: left;
+}
+.footer-contenedor h1{
+    margin: 0;
+}
+.redes-sociales{
+    display: flex;
+}
+.redes-sociales a{
+    margin: 0px 15px;
+}
+.redes-sociales a img{
+    width: 30px;
+}
+.footer-contenedor hr{
+    width: 80%;
+    margin: auto;
+    border-color: gray;
+    border-width: 1px;
+}
+.copy-footer{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    margin: 10px 0px 0px 0px;
+    text-align: center;
+    justify-content: center;
+    font-family: 'Roboto';
+
+}
+.copy-footer p{
+    margin: 0;
+    text-align: center;
+}
+.copy-footer a{
+    padding:0px 10px;
+    color: black;
+    text-decoration: none;
+}
+.copy-footer a:hover{
+    text-decoration: underline black;
+
+}
+
+.copy-footer a:not(:last-child)::after{
+    content: "";
+    display: inline-block;
+    border-right: 1px solid gray;
+    margin-left: 20px;
+    height: 16px;
+    vertical-align: middle;
+}
+.footer-content{
+    display: flex;
+    flex-direction: column;
+}
+.footer-box-contenedor{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 50px;
+    text-align: center;
+}
+.footer-primero{
+    width: 100%;
+}
+.footer-box-contenedor a{
+    margin-bottom: 5px;
+    color: rgb(49, 49, 49);
+    text-decoration: none;
+}
+.footer-box-contenedor a:hover{
+    text-decoration: underline;
+}
+
